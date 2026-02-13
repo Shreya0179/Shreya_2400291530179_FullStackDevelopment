@@ -1,0 +1,9 @@
+# here we write those files that we dont want to upload on github, like .env file, node_modules folder, etc. We can also write the name of the files that we want to ignore while uploading on github. For example, if we have a file named "secret.txt" and we dont want to upload it on github, then we can write "secret.txt" in the .gitignore file. So, whenever we try to upload our code on github, it will ignore the "secret.txt" file and it will not be uploaded on github. This is how we can use .gitignore file to ignore certain files while uploading our code on github.
+# github ignore file
+
+node_modules/
+
+# we wrote node_module to ignore. because it will automaticaaly be created when we run npm install command.
+# so, we dont want to upload it on github. 
+#because it will take a lot of space on github.
+# so, we can ignore it by writing node_modules/ in the .gitignore file.
